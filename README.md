@@ -3,11 +3,12 @@
 A modern **PyQt5-based Modbus RTU Relay Controller** for Windows that allows easy control of 1–4 relay Modbus RTU boards over an RS485 serial connection.
 
 ---
+<img width="960" height="1280" alt="4 channel relay board digitalmonk biz" src="https://github.com/user-attachments/assets/4ea804e4-884c-4ba8-bcba-53dce4ed934d" />
 
 ## Features
 
 * Modern dark-themed PyQt5 interface
-* Control 1 to 8 Modbus relays
+* Control 1 to 4 Modbus relays
 * Individual relay ON/OFF control
 * Global ALL ON / ALL OFF buttons
 * Automatic COM port detection
