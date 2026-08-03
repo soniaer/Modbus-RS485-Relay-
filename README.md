@@ -162,8 +162,5 @@ This project is released under the MIT License.
 
 ---
 
-This README is based on the uploaded source code, which implements a PyQt5 Modbus RTU relay controller with CRC handling, a background serial worker, relay widgets, logging, and an information dialog.   
-
-
 Buy link : https://www.amazon.com/JESSINIE-Anti-Reverse-Protection-Industrial-Automation/dp/B0F1C7YCKX/ref=sr_1_1
 
